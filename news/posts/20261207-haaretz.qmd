@@ -1,0 +1,59 @@
+---
+title: "Haaretz reports on Gaza tent mapping"
+subtitle: "How Gaza Became the World's Largest Tent City"
+date: 2026-12-07
+author: "Doug Leasure"
+description: ""
+image: "../../assets/images/news/20261207-haaretz/haaretz-almawasi-fade.gif"
+categories: [news, research, data]
+---
+
+::: {.post-shell}
+
+![**Click image to view full-screen.** Al Mawasi neighbourhood was mostly farmland before the war. Here, that landscape fades into a current view where families displaced from their homes have built temporary tent shelters in nearly every available space.](../../assets/images/news/20261207-haaretz/haaretz-almawasi-fade.gif){.lightbox}
+
+<style>
+/* Enlarge this page's Quarto lightbox image to the viewport while keeping its 900:568 ratio. */
+.glightbox-container .gslide-image,
+.glightbox-container .gslide-media {
+  width: min(100vw, 158.45vh) !important;
+  max-width: none !important;
+}
+.glightbox-container .gslide-image img {
+  display: block;
+  width: 100% !important;
+  height: auto !important;
+  max-width: none !important;
+  max-height: 100vh !important;
+}
+</style>
+
+[**Read the Haaretz article**](https://www.haaretz.com/israel-news/2026-12-07/ty-article-magazine/.premium/the-worlds-largest-tent-city-is-an-hours-drive-from-tel-aviv/000001a2-4fe2-d1ea-abaa-cfffc4520000?gift=08f2882066c5485b98430d83e57d1e1d). Reporting by Yarden Michaeli and Nir Hasson for Haaretz used automated tent mapping from Real Good Research and the [Algorithmic Governance Foundation](https://algorithmicgovernance.org) to highlight the scale of Gaza’s humanitarian crisis. We recently estimated that about 1.4 million people were living in more than 230,000 tents across the Gaza Strip. OCHA also used our population estimates and tent mapping in [its report](https://realgoodresearch.com/news/posts/20261116-ocha-gaza-access-movement.html).  
+
+Michaeli and Hasson wrote: “Imagine everyone living in Jerusalem and Tel Aviv combined -- or everyone in San Diego, California or Milan, Italy -- moving out of their homes and into tents.” Now imagine a forecast of sustained heavy rain and high winds. This is the reality for about two out of every three Gazans. Many have been forced to live in tents because entire cities, including Rafah, Beit Hanoun, and Beit Lahiya, have been largely razed. Nearly every residential building has been erased from the landscape.  
+
+![**Click image to view full-screen.** Rafah before the war and now, showing the complete demolition of nearly every residential building across the city.](../../assets/images/news/20261207-haaretz/haaretz-rafah-fade.gif){.lightbox}
+
+Our research helps quantify where forcibly displaced people are living, enabling humanitarian partners to target life-saving aid as conditions on the ground change. 
+
+
+### About our tent mapping
+
+Real Good Research maps tent shelters from satellite imagery provided by Planet Labs using a machine learning model developed with partners including the [Algorithmic Governance Foundation](https://algorithmicgovernance.org), Eden Technology, and [Forensic Architecture](https://forensic-architecture.org). The mapping helps document where tents are located and how shelter patterns change over time. This work was made possible by everyone’s commitment to open-source science and collaboration. 
+
+The open-source tent mapping algorithm TentNetFA is described in our [Real Good Docs](https://docs.realgoodresearch.com/books/tent-mapping/tentnetfa.html).  
+
+The source code is freely available from our [TentNetFA fork](https://github.com/realgoodresearch/TentNetFA) and the [original repository from Algorithmic Governance Foundation](https://github.com/algorithmicgovernance/TentNetFA).  
+
+
+### Our data in the article
+
+The Haaretz article used our [population nowcasting](https://docs.realgoodresearch.com/books/nowpop/gaza-nowpop-telecoms.html) and [tent mapping](https://docs.realgoodresearch.com/books/tent-mapping/overview.html) work. 
+
+The tent mapping results and population estimates cited in the article are available here:  
+
+- August 2026 tent mapping ([Zhang et al. 2026](https://data.realgoodresearch.com/collection.html?slug=gazatents-5aug2026))  
+- October 2026 tent mapping ([Leasure et al. 2026](https://data.realgoodresearch.com/collection.html?slug=gazatents-16oct2026))  
+- July 2026 population nowcasting ([Leasure 2026](https://data.realgoodresearch.com/collection.html?slug=gazanowpop-14jul2026))
+
+:::
