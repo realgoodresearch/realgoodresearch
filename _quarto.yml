@@ -2,6 +2,8 @@ project:
   type: website
   resources:
     - CNAME
+    - assets/images/news/20261207-haaretz/haaretz-almawasi.mp4
+    - assets/images/news/20261207-haaretz/haaretz-home-poster.webp
 
 website:
   title: "Real Good Research"

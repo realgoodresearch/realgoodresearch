@@ -386,7 +386,9 @@ body.nav-fixed.home-landing .quarto-container,
 }
 
 #listing-home-news .card-img-top img,
-#listing-home-news .thumbnail img {
+#listing-home-news .thumbnail img,
+#listing-home-news .card-img-top video,
+#listing-home-news .thumbnail video {
   width: 100%;
   height: 100% !important;
   object-fit: cover;
@@ -397,7 +399,9 @@ body.nav-fixed.home-landing .quarto-container,
 }
 
 #listing-home-news .g-col-1.is-active .card-img-top img,
-#listing-home-news .g-col-1.is-active .thumbnail img {
+#listing-home-news .g-col-1.is-active .thumbnail img,
+#listing-home-news .g-col-1.is-active .card-img-top video,
+#listing-home-news .g-col-1.is-active .thumbnail video {
   transform: scale(1);
 }
 
