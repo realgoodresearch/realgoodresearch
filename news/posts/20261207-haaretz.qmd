@@ -8,31 +8,19 @@ image: "../../assets/images/news/20261207-haaretz/haaretz-home-poster.webp"
 categories: [news, research, data]
 ---
 
+<figure class="post-media-figure"><video class="post-media-video" controls autoplay loop muted playsinline preload="metadata" poster="../../assets/images/news/20261207-haaretz/haaretz-almawasi-poster.webp" aria-label="Al Mawasi before the war and now"><source src="../../assets/images/news/20261207-haaretz/haaretz-almawasi.mp4" type="video/mp4">Video playback is not supported. <a href="../../assets/images/news/20261207-haaretz/haaretz-almawasi-fade.gif">View the animated GIF instead.</a></video><figcaption>Al Mawasi neighbourhood was mostly farmland before the war. Here, that landscape fades into a current view where families displaced from their homes have built temporary tent shelters in nearly every available space. Imagery from Planet Labs. **Use video controls for full-screen view.**</figcaption></figure>
+
 ::: {.post-shell}
-
-![**Click image to view full-screen.** Al Mawasi neighbourhood was mostly farmland before the war. Here, that landscape fades into a current view where families displaced from their homes have built temporary tent shelters in nearly every available space.](../../assets/images/news/20261207-haaretz/haaretz-almawasi-fade.gif){.lightbox}
-
-<style>
-/* Enlarge this page's Quarto lightbox image to the viewport while keeping its 900:568 ratio. */
-.glightbox-container .gslide-image,
-.glightbox-container .gslide-media {
-  width: min(100vw, 158.45vh) !important;
-  max-width: none !important;
-}
-.glightbox-container .gslide-image img {
-  display: block;
-  width: 100% !important;
-  height: auto !important;
-  max-width: none !important;
-  max-height: 100vh !important;
-}
-</style>
 
 [**Read the Haaretz article**](https://www.haaretz.com/israel-news/2026-12-07/ty-article-magazine/.premium/the-worlds-largest-tent-city-is-an-hours-drive-from-tel-aviv/000001a2-4fe2-d1ea-abaa-cfffc4520000?gift=08f2882066c5485b98430d83e57d1e1d). Reporting by Yarden Michaeli and Nir Hasson for Haaretz used automated tent mapping from Real Good Research and the [Algorithmic Governance Foundation](https://algorithmicgovernance.org) to highlight the scale of Gaza’s humanitarian crisis. We recently estimated that about 1.4 million people were living in more than 230,000 tents across the Gaza Strip. OCHA also used our population estimates and tent mapping in [its report](https://realgoodresearch.com/news/posts/20261116-ocha-gaza-access-movement.html).  
 
 Michaeli and Hasson wrote: “Imagine everyone living in Jerusalem and Tel Aviv combined -- or everyone in San Diego, California or Milan, Italy -- moving out of their homes and into tents.” Now imagine a forecast of sustained heavy rain and high winds. This is the reality for about two out of every three Gazans. Many have been forced to live in tents because entire cities, including Rafah, Beit Hanoun, and Beit Lahiya, have been largely razed. Nearly every residential building has been erased from the landscape.  
 
-![**Click image to view full-screen.** Rafah before the war and now, showing the complete demolition of nearly every residential building across the city.](../../assets/images/news/20261207-haaretz/haaretz-rafah-fade.gif){.lightbox}
+:::
+
+<figure class="post-media-figure"><video class="post-media-video" controls autoplay loop muted playsinline preload="metadata" poster="../../assets/images/news/20261207-haaretz/haaretz-rafah-poster.webp" aria-label="Rafah before the war and now"><source src="../../assets/images/news/20261207-haaretz/haaretz-rafah.mp4" type="video/mp4">Video playback is not supported. <a href="../../assets/images/news/20261207-haaretz/haaretz-rafah-fade.gif">View the animated GIF instead.</a></video><figcaption>Rafah before the war and now, showing the complete demolition of nearly every residential building across the city. Imagery from Planet Labs. **Use video controls for full-screen view.**</figcaption></figure>
+
+::: {.post-shell}
 
 Our research helps quantify where forcibly displaced people are living, enabling humanitarian partners to target life-saving aid as conditions on the ground change. 
 

@@ -4,6 +4,9 @@ project:
     - CNAME
     - assets/images/news/20261207-haaretz/haaretz-almawasi.mp4
     - assets/images/news/20261207-haaretz/haaretz-home-poster.webp
+    - assets/images/news/20261207-haaretz/haaretz-almawasi-poster.webp
+    - assets/images/news/20261207-haaretz/haaretz-rafah.mp4
+    - assets/images/news/20261207-haaretz/haaretz-rafah-poster.webp
 
 website:
   title: "Real Good Research"
