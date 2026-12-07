@@ -2,6 +2,7 @@
   {
     "listing": "/news/index.html",
     "items": [
+      "/news/posts/20261207-haaretz.html",
       "/news/posts/20261116-ocha-gaza-access-movement.html",
       "/news/posts/20260903-cic.html",
       "/news/posts/20260707-census-palestine.html",
@@ -16,6 +17,7 @@
   {
     "listing": "/index.html",
     "items": [
+      "/news/posts/20261207-haaretz.html",
       "/news/posts/20261116-ocha-gaza-access-movement.html",
       "/news/posts/20260903-cic.html",
       "/news/posts/20260707-census-palestine.html",
