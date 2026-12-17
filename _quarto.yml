@@ -45,6 +45,7 @@ format:
       - cosmo
       - custom-theme.scss
     include-after-body: _footer.html
+    link-external-newwindow: true
     toc: false
     page-layout: full
     smooth-scroll: true

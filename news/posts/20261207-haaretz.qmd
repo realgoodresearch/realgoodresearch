@@ -12,7 +12,7 @@ categories: [news, research, data]
 
 ::: {.post-shell}
 
-[**Read the Haaretz digital article**](https://www.haaretz.com/israel-news/2026-12-07/ty-article-magazine/.premium/the-worlds-largest-tent-city-is-an-hours-drive-from-tel-aviv/000001a2-4fe2-d1ea-abaa-cfffc4520000?gift=08f2882066c5485b98430d83e57d1e1d) (see print article below). Reporting by Yarden Michaeli and Nir Hasson for Haaretz used automated tent mapping from Real Good Research and the [Algorithmic Governance Foundation](https://algorithmicgovernance.org) to highlight the scale of Gaza’s humanitarian crisis. We recently estimated that about 1.4 million people were living in more than 230,000 tents across the Gaza Strip. OCHA also used our population estimates and tent mapping in [its report](https://realgoodresearch.com/news/posts/20261116-ocha-gaza-access-movement.html).  
+[**Read the Haaretz digital article**](https://www.haaretz.com/israel-news/2026-12-07/ty-article-magazine/.premium/the-worlds-largest-tent-city-is-an-hours-drive-from-tel-aviv/000001a2-4fe2-d1ea-abaa-cfffc4520000?gift=08f2882066c5485b98430d83e57d1e1d) (see print article below). Reporting by Yarden Michaeli and Nir Hasson for Haaretz used automated tent mapping from Real Good Research, the [Algorithmic Governance Foundation](https://algorithmicgovernance.org), and [Forensic Architecture](https://forensic-architecture.org) to highlight the scale of Gaza’s humanitarian crisis. We recently estimated that about 1.4 million people were living in more than 230,000 tents across the Gaza Strip. OCHA also used our population estimates and tent mapping in [its report](https://realgoodresearch.com/news/posts/20261116-ocha-gaza-access-movement.html).  
 
 Michaeli and Hasson wrote: “Imagine everyone living in Jerusalem and Tel Aviv combined -- or everyone in San Diego, California or Milan, Italy -- moving out of their homes and into tents.” Now imagine a forecast of sustained heavy rain and high winds. This is the reality for about two out of every three Gazans. Many have been forced to live in tents because entire cities, including Rafah, Beit Hanoun, and Beit Lahiya, have been largely razed. Nearly every residential building has been erased from the landscape.  
 
@@ -23,6 +23,13 @@ Michaeli and Hasson wrote: “Imagine everyone living in Jerusalem and Tel Aviv 
 ::: {.post-shell}
 
 Our research helps quantify where forcibly displaced people are living, enabling humanitarian partners to target life-saving aid as conditions on the ground change. 
+
+### Shaping the wider discussion
+
+The new Israeli foreign minister, Yair Lapid, [highlighted the suffering of 1.4 million Gazans in tents](https://www.bbc.co.uk/news/articles/c6p9d3n7981ro) in his first speech as foreign minister, echoing the Haaretz article and our population figures initially amplified in [OCHA's needs assesment poster](https://realgoodresearch.com/news/posts/20261116-ocha-gaza-access-movement.html).
+
+
+The [Haaretz Podcast](https://open.spotify.com/episode/0yF2zqalUX8qF2P3Hmebto) discusses the humanitarian crisis in Gaza that awaits the new Israeli government with reference to our tent mapping and humanitarian population nowcasting work.
 
 
 ### About our tent mapping
