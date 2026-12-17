@@ -195,7 +195,7 @@ Al Mawasi neighbourhood was mostly farmland before the war. Here, that landscape
 </figcaption>
 </figure>
 <div class="post-shell">
-<p><a href="https://www.haaretz.com/israel-news/2026-12-07/ty-article-magazine/.premium/the-worlds-largest-tent-city-is-an-hours-drive-from-tel-aviv/000001a2-4fe2-d1ea-abaa-cfffc4520000?gift=08f2882066c5485b98430d83e57d1e1d"><strong>Read the Haaretz digital article</strong></a> (see print article below). Reporting by Yarden Michaeli and Nir Hasson for Haaretz used automated tent mapping from Real Good Research and the <a href="https://algorithmicgovernance.org">Algorithmic Governance Foundation</a> to highlight the scale of Gaza’s humanitarian crisis. We recently estimated that about 1.4 million people were living in more than 230,000 tents across the Gaza Strip. OCHA also used our population estimates and tent mapping in <a href="https://realgoodresearch.com/news/posts/20261116-ocha-gaza-access-movement.html">its report</a>.</p>
+<p><a href="https://www.haaretz.com/israel-news/2026-12-07/ty-article-magazine/.premium/the-worlds-largest-tent-city-is-an-hours-drive-from-tel-aviv/000001a2-4fe2-d1ea-abaa-cfffc4520000?gift=08f2882066c5485b98430d83e57d1e1d"><strong>Read the Haaretz digital article</strong></a> (see print article below). Reporting by Yarden Michaeli and Nir Hasson for Haaretz used automated tent mapping from Real Good Research, the <a href="https://algorithmicgovernance.org">Algorithmic Governance Foundation</a>, and <a href="https://forensic-architecture.org">Forensic Architecture</a> to highlight the scale of Gaza’s humanitarian crisis. We recently estimated that about 1.4 million people were living in more than 230,000 tents across the Gaza Strip. OCHA also used our population estimates and tent mapping in <a href="https://realgoodresearch.com/news/posts/20261116-ocha-gaza-access-movement.html">its report</a>.</p>
 <p>Michaeli and Hasson wrote: “Imagine everyone living in Jerusalem and Tel Aviv combined – or everyone in San Diego, California or Milan, Italy – moving out of their homes and into tents.” Now imagine a forecast of sustained heavy rain and high winds. This is the reality for about two out of every three Gazans. Many have been forced to live in tents because entire cities, including Rafah, Beit Hanoun, and Beit Lahiya, have been largely razed. Nearly every residential building has been erased from the landscape.</p>
 </div>
 <figure class="post-media-figure figure">
@@ -208,6 +208,11 @@ Rafah before the war and now, showing the complete demolition of nearly every re
 </figure>
 <div class="post-shell">
 <p>Our research helps quantify where forcibly displaced people are living, enabling humanitarian partners to target life-saving aid as conditions on the ground change.</p>
+<section id="shaping-the-wider-discussion" class="level3">
+<h3 class="anchored" data-anchor-id="shaping-the-wider-discussion">Shaping the wider discussion</h3>
+<p>The new Israeli foreign minister, Yair Lapid, <a href="https://www.bbc.co.uk/news/articles/c6p9d3n7981ro">highlighted the suffering of 1.4 million Gazans in tents</a> in his first speech as foreign minister, echoing the Haaretz article and our population figures initially amplified in <a href="https://realgoodresearch.com/news/posts/20261116-ocha-gaza-access-movement.html">OCHA’s needs assesment poster</a>.</p>
+<p>The <a href="https://open.spotify.com/episode/0yF2zqalUX8qF2P3Hmebto">Haaretz Podcast</a> discusses the humanitarian crisis in Gaza that awaits the new Israeli government with reference to our tent mapping and humanitarian population nowcasting work.</p>
+</section>
 <section id="about-our-tent-mapping" class="level3">
 <h3 class="anchored" data-anchor-id="about-our-tent-mapping">About our tent mapping</h3>
 <p>Real Good Research maps tent shelters from satellite imagery provided by Planet Labs using a machine learning model developed with partners including the <a href="https://algorithmicgovernance.org">Algorithmic Governance Foundation</a>, Eden Technology, and <a href="https://forensic-architecture.org">Forensic Architecture</a>. The mapping helps document where tents are located and how shelter patterns change over time. This work was made possible by everyone’s commitment to open-source science and collaboration.</p>
@@ -347,6 +352,24 @@ Rafah before the war and now, showing the complete demolition of nearly every re
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
         var filterRegex = new RegExp("https:\/\/realgoodresearch\.com");
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -361,6 +384,12 @@ Rafah before the war and now, showing the complete demolition of nearly every re
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+            describeNewWindow(link);
           if (!link.classList.contains('no-external-icon')) {
           }
         }
